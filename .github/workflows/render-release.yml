@@ -110,6 +110,8 @@ jobs:
             output/cover_letter.docx
             output/references.bib
             output/literature_review.qmd
+            docs/architecture.svg
+            docs/architecture-dark.svg
 
       - name: Upload artifacts
         uses: actions/upload-artifact@v4

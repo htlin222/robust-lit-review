@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1163 542" width="1163" height="542" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, 'Noto Sans TC', sans-serif" role="img" aria-label="robust-lit-review architecture">
+<title>robust-lit-review architecture</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#111111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="287" y="108" width="848" height="406" rx="18" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6 6"/>
+<text x="309" y="139" font-size="19" font-weight="600" fill="#111111">Claude Code agents</text>
+<path d="M254.0,194.0 L313.0,194.0" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M539.0,194.0 L598.0,194.0" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M824.0,194.0 L883.0,194.0" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M996.0,232.0 L996.0,284.0" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M883.0,322.0 L824.0,322.0" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M711.0,360.0 L711.0,412.0" fill="none" stroke="#111111" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="721.0" y="390.0" font-size="13" fill="#6b6b6b">until all pass</text>
+<path d="M598.0,322.0 L539.0,322.0" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M313.0,322.0 L254.0,322.0" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M711.0,156.0 L711.0,66.0 L883.0,66.0" fill="none" stroke="#111111" stroke-width="1.5" stroke-dasharray="5 5" marker-end="url(#a)"/>
+<rect x="28" y="156" width="226" height="76" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="141.0" y="190.0" font-size="19.0" font-weight="600" text-anchor="middle" fill="#111111">Topic or claim</text>
+<text x="141.0" y="213.0" font-size="12.8" text-anchor="middle" fill="#6b6b6b">/lit-review · /claim-appraise</text>
+<rect x="313" y="156" width="226" height="76" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="426.0" y="190.0" font-size="19.0" font-weight="600" text-anchor="middle" fill="#111111">Search</text>
+<text x="426.0" y="213.0" font-size="14.0" text-anchor="middle" fill="#6b6b6b">Scopus · PubMed · Embase</text>
+<rect x="598" y="156" width="226" height="76" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="711.0" y="190.0" font-size="19.0" font-weight="600" text-anchor="middle" fill="#111111">Screen &amp; verify</text>
+<text x="711.0" y="213.0" font-size="12.4" text-anchor="middle" fill="#6b6b6b">dedupe · CiteScore · DOI check</text>
+<rect x="883" y="156" width="226" height="76" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="996.0" y="190.0" font-size="19.0" font-weight="600" text-anchor="middle" fill="#111111">Extract</text>
+<text x="996.0" y="213.0" font-size="14.0" text-anchor="middle" fill="#6b6b6b">abstracts · Haiku agents</text>
+<rect x="883" y="284" width="226" height="76" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="996.0" y="318.0" font-size="19.0" font-weight="600" text-anchor="middle" fill="#111111">Write</text>
+<text x="996.0" y="341.0" font-size="14.0" text-anchor="middle" fill="#6b6b6b">8 parallel section agents</text>
+<rect x="598" y="284" width="226" height="76" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="711.0" y="318.0" font-size="19.0" font-weight="600" text-anchor="middle" fill="#111111">PRISMA 2020 audit</text>
+<text x="711.0" y="341.0" font-size="14.0" text-anchor="middle" fill="#6b6b6b">27 items</text>
+<rect x="598" y="412" width="226" height="76" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="711.0" y="446.0" font-size="19.0" font-weight="600" text-anchor="middle" fill="#111111">Repair agents</text>
+<text x="711.0" y="469.0" font-size="14.0" text-anchor="middle" fill="#6b6b6b">fix gaps</text>
+<rect x="313" y="284" width="226" height="76" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="426.0" y="318.0" font-size="19.0" font-weight="600" text-anchor="middle" fill="#111111">Render</text>
+<text x="426.0" y="341.0" font-size="11.6" text-anchor="middle" fill="#6b6b6b">Quarto PDF · DOCX · cover letter</text>
+<rect x="28" y="284" width="226" height="76" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="141.0" y="318.0" font-size="19.0" font-weight="600" text-anchor="middle" fill="#111111">GitHub Release</text>
+<text x="141.0" y="341.0" font-size="14.0" text-anchor="middle" fill="#6b6b6b">manuscript package</text>
+<rect x="883" y="28" width="226" height="76" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="996.0" y="62.0" font-size="19.0" font-weight="600" text-anchor="middle" fill="#111111">Claim verdict site</text>
+<text x="996.0" y="85.0" font-size="14.0" text-anchor="middle" fill="#6b6b6b">GRADE · Cloudflare Pages</text>
+</svg>

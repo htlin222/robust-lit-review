@@ -13,6 +13,13 @@
 >
 > [![4+2R 代謝飲食法 evidence appraisal](https://verdict-4plus2r-sr.pages.dev/assets/og-image.png)](https://verdict-4plus2r-sr.pages.dev/)
 
+## Architecture
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.svg">
+  <img alt="robust-lit-review architecture" src="docs/architecture.svg">
+</picture>
+
 ## Why "Robust"?
 
 Most automated review tools stop at collecting references. This pipeline goes all the way to a **submission-ready manuscript** with built-in quality assurance:
