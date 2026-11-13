@@ -15,10 +15,11 @@
 
 ## Architecture
 
-<picture>
+<p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.svg">
-  <img alt="robust-lit-review architecture" src="docs/architecture.svg">
-</picture>
+  <source media="(prefers-color-scheme: light)" srcset="docs/architecture.svg">
+  <img alt="robust-lit-review architecture" src="docs/architecture.svg" width="100%">
+</picture></p>
 
 ## Why "Robust"?
 
