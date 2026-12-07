@@ -1,0 +1,666 @@
+{
+ "section": "05-diabetes-metabolic",
+ "articles": [
+  {
+   "key": "Tian2017Dietary",
+   "title": "Dietary Protein Consumption and the Risk of Type 2 Diabetes: A Systematic Review and Meta-Analysis of Cohort Studies.",
+   "journal": "Nutrients",
+   "year": 2017,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Tian, Shuang",
+   "abstract": "Recently, some studies have focused on the relationship between dietary protein intake and the risk of type 2 diabetes mellitus (T2DM), but the conclusions have been inconsistent. Therefore, in this paper, a systematic review and meta-analysis of cohort studies regarding protein consumption and T2DM risk are conducted in order to present the association between them. We searched the PubMed and Embase databases for cohort studies on dietary protein, high-protein food consumption and risk of T2DM, up to July 2017. A summary of relative risks was compiled by the fixed-effect model or random-effect model. Eleven cohort studies regarded protein intake and T2DM (52,637 cases among 483,174 participants). The summary RR and 95% CI (Confidence Interval) of T2DM was 1.12 (1.08-1.17) in all subjects, 1.13 (1.04-1.24) in men, and 1.09 (1.04-1.15) in women for total protein;1.14 (1.09-1.19) in all subjects, 1.23 (1.09-1.38) in men, and 1.11 (1.03-1.19) in women for animal protein; 0.96 (0.88-1.06) in all subjects, 0.98 (0.72-1.34) in men, and 0.92 (0.86-0.98) in women for plant protein. We also compared the association between different food sources of protein and the risk of T2DM. The summary RR (Relative Risk) and 95% CI of T2DM was 1.22 (1.09-1.36) for red meat, 1.39 (1.29-1.49) for processed meat, 1.03 (0.89-1.17) for fish, 1.03 (0.64-1.67) for egg, 0.89 (0.84-0.94) for total dairy products, 0.87 (0.78-0.96) for whole milk, 0.83 (0.70-0.98) for yogurt, 0.74 (0.59-0.93) in women for soy. This meta-analysis shows that total protein and animal protein could increase the risk of T2DM in both males and females, and plant protein decreases the risk of T2DM in females. The association between high-protein food types and T2DM are also different. Red meat and processed meat are risk factors of T2DM, and soy, dairy and dairy products are the protective factors of T2DM. Egg and fish intake are not associated with a decreased risk of T2DM. This research indicates the type of dietary protein and food sources of protein that should be considered for the prevention of diabetes."
+  },
+  {
+   "key": "Fan2019Dietary",
+   "title": "Dietary Protein Consumption and the Risk of Type 2 Diabetes: ADose-Response Meta-Analysis of Prospective Studies.",
+   "journal": "Nutrients",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Fan, Mengying",
+   "abstract": "The relationship between dietary protein consumption and the risk of type 2 diabetes (T2D) has been inconsistent. The aim of this meta-analysis was to explore the relations between dietary protein consumption and the risk of T2D. We conducted systematic retrieval of prospective studies in PubMed, Embase, and Web of Science. Summary relative risks were compiled with a fixed effects model or a random effects model, and a restricted cubic spline regression model and generalized least squares analysis were used to evaluate the diet-T2D incidence relationship. T2D risk increased with increasing consumption of total protein and animal protein, red meat, processed meat, milk, and eggs, respectively, while plant protein and yogurt had an inverse relationship. A non-linear association with the risk for T2D was found for the consumption of plant protein, processed meat, milk, yogurt, and soy. This meta-analysis suggests that substitution of plant protein and yogurt for animal protein, especially red meat and processed meat, can reduce the risk for T2D."
+  },
+  {
+   "key": "Fotouhi2024Association",
+   "title": "Association between total, animal, and plant protein intake and type 2 diabetes risk in adults: A systematic review and dose-response meta-analysis of prospective cohort studies.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Fotouhi Ardakani, Amirmahdi",
+   "abstract": "BACKGROUND AND AIMS: While clinical studies indicate that dietary protein may benefit glucose homeostasis in type 2 diabetes (T2D), the impact of dietary protein, including whether the protein is of animal or plant origin, on the risk of T2D is uncertain. We conducted a systematic review and meta-analysis to evaluate the associations of total, animal, and plant protein intakes with the risk of T2D. METHODS: A systematic search was performed using multiple data sources, including PubMed/Medline, ISI Web of Science, Scopus, and Google Scholar, with the data cut-off in May 2023. Our selection criteria focused on prospective cohort studies that reported risk estimates for the association between protein intake and T2D risk. For data synthesis, we calculated summary relative risks and 95% confidence intervals for the highest versus lowest categories of protein intake using random-effects models. Furthermore, we conducted both linear and non-linear dose-response analyses to assess the dose-response associations between protein intake and T2D risk. RESULTS: Sixteen prospective cohort studies, involving 615,125 participants and 52,342 T2D cases, were identified, of which eleven studies reported data on intake of both animal and plant protein. Intakes of total (pooled effect size: 1.14, 95% CI: 1.04-1.24) and animal (pooled effect size: 1.18, 95% CI: 1.09-1.27) protein were associated with an increased risk of T2D. These effects were dose-related - each 20-g increase in total or animal protein intake increased the risk of T2D by \u223c3% and \u223c7%, respectively. In contrast, there was no association between intake of plant protein and T2D risk (pooled effect size: 0.98, 95% CI: 0.89-1.08), while replacing animal with plant protein intake (per each 20\u00a0g) was associated with a reduced risk of T2D (pooled effect size: 0.80, 95% CI: 0.76-0.84). CONCLUSIONS: Our findings indicate that long-term consumption of animal, but not plant, protein is associated with a significant and dose-dependent increase in the risk of T2D, with the implication that replacement of animal with plant protein intake may lower the risk of T2D."
+  },
+  {
+   "key": "Schulze2024Protein",
+   "title": "Protein intake and type 2 diabetes mellitus: an umbrella review of systematic reviews for the evidence-based guideline for protein intake of the German Nutrition Society.",
+   "journal": "European journal of nutrition",
+   "year": 2024,
+   "quartile": "Q2",
+   "theme": "diabetes_metabolic",
+   "first_author": "Schulze, Matthias B",
+   "abstract": "PURPOSE: Protein-rich foods show heterogeneous associations with the risk of type 2 diabetes (T2D) and it remains unclear whether habitual protein intake is related to T2D risk. We carried out an umbrella review of systematic reviews (SR) of randomised trials and/or cohort studies on protein intake in relation to risks of T2D. METHODS: Following a pre-specified protocol (PROSPERO: CRD42018082395), we retrieved SRs on protein intake and T2D risk published between July 1st 2009 and May 22nd 2022, and assessed the methodological quality and outcome-specific certainty of the evidence using a modified version of AMSTAR 2 and NutriGrade, respectively. The overall certainty of evidence was rated according to predefined criteria. RESULTS: Eight SRs were identified of which six contained meta-analyses. The majority of SRs on total protein intake had moderate or high methodological quality and moderate outcome-specific certainty of evidence according to NutriGrade, however, the latter was low for the majority of SRs on animal and plant protein. Six of the eight SRs reported risk increases with both total and animal protein. According to one SR, total protein intake in studies was\u2009~\u200921 energy percentage (%E) in the highest intake category and 15%E in the lowest intake category. Relative Risks comparing high versus low intake in most recent SRs ranged from 1.09 (two SRs, 95% CIs 1.02-1.15 and 1.06-1.13) to 1.11 (1.05-1.16) for total protein (between 8 and 12 cohort studies included) and from 1.13 (1.08-1.19) to 1.19 (two SRs, 1.11-1.28 and 1.11-1.28) (8-9 cohort studies) for animal protein. However, SRs on RCTs examining major glycaemic traits (HbA CONCLUSION: Higher total protein intake was possibly associated with higher T2D risk, while there is insufficient evidence for a risk increase with higher intakes of animal protein and a risk decrease with plant protein intake. Given that most SRs on plant protein did not indicate an association, there is possibly a lack of an effect."
+  },
+  {
+   "key": "ChalvonDemersay2017A",
+   "title": "A Systematic Review of the Effects of Plant Compared with Animal Protein Sources on Features of Metabolic Syndrome.",
+   "journal": "The Journal of nutrition",
+   "year": 2017,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Chalvon-Demersay, Tristan",
+   "abstract": "Dietary protein may play an important role in the prevention of metabolic dysfunctions. However, the way in which the protein source affects these dysfunctions has not been clearly established. The aim of the current systematic review was to compare the impact of plant- and animal-sourced dietary proteins on several features of metabolic syndrome in humans. The PubMed database was searched for both chronic and acute interventional studies, as well as observational studies, in healthy humans or those with metabolic dysfunctions, in which the impact of animal and plant protein intake was compared while using the following variables: cholesterolemia and triglyceridemia, blood pressure, glucose homeostasis, and body composition. Based on data extraction, we observed that soy protein consumption (with isoflavones), but not soy protein alone (without isoflavones) or other plant proteins (pea and lupine proteins, wheat gluten), leads to a 3% greater decrease in both total and LDL cholesterol compared with animal-sourced protein ingestion, especially in individuals with high fasting cholesterol concentrations. This observation was made when animal proteins were provided as a whole diet rather than given supplementally. Some observational studies reported an inverse association between plant protein intake and systolic and diastolic blood pressure, but this was not confirmed by intervention studies. Moreover, plant protein (wheat gluten, soy protein) intake as part of a mixed meal resulted in a lower postprandial insulin response than did whey. This systematic review provides some evidence that the intake of soy protein associated with isoflavones may prevent the onset of risk factors associated with cardiovascular disease, i.e., hypercholesterolemia and hypertension, in humans. However, we were not able to draw any further conclusions from the present work on the positive effects of plant proteins relating to glucose homeostasis and body composition."
+  },
+  {
+   "key": "Markova2017Isocaloric",
+   "title": "Isocaloric Diets High in Animal or Plant Protein Reduce Liver Fat and Inflammation in Individuals With Type 2 Diabetes.",
+   "journal": "Gastroenterology",
+   "year": 2017,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Markova, Mariya",
+   "abstract": "BACKGROUND & AIMS: Nonalcoholic fatty liver disease (NAFLD) is associated with increased risk of hepatic, cardiovascular, and metabolic diseases. High-protein diets, rich in methionine and branched chain amino acids (BCAAs), apparently reduce liver fat, but can induce insulin resistance. We investigated the effects of diets high in animal protein (AP) vs plant protein (PP), which differ in levels of methionine and BCAAs, in patients with type 2 diabetes and NAFLD. We examined levels of liver fat, lipogenic indices, markers of inflammation, serum levels of fibroblast growth factor 21 (FGF21), and activation of signaling pathways in adipose tissue. METHODS: We performed a prospective study of individuals with type 2 diabetes and NAFLD at a tertiary medical center in Germany from June 2013 through March 2015. We analyzed data from 37 subjects placed on a diet high in AP (rich in meat and dairy foods; n\u00a0= 18) or PP (mainly legume protein; n\u00a0= 19) without calorie restriction for 6 weeks. The diets were isocaloric with the same macronutrient composition (30% protein, 40% carbohydrates, and 30% fat). Participants were examined at the start of the study and after the 6-week diet period for body mass index, body composition, hip circumference, resting energy expenditure, and respiratory quotient. Body fat and intrahepatic fat were detected by magnetic resonance imaging and spectroscopy, respectively. Levels of glucose, insulin, liver enzymes, and inflammation markers, as well as individual free fatty acids and free amino acids, were measured in collected blood samples. Hyperinsulinemic euglycemic clamps were performed to determine whole-body insulin sensitivity. Subcutaneous adipose tissue samples were collected and analyzed for gene expression patterns and phosphorylation of signaling proteins. RESULTS: Postprandial levels of BCAAs and methionine were significantly higher in subjects on the AP vs the PP diet. The AP and PP diets each reduced liver fat by 36%-48% within 6 weeks (for AP diet P\u00a0= .0002; for PP diet P\u00a0= .001). These reductions were unrelated to change in body weight, but correlated with down-regulation of lipolysis and lipogenic indices. Serum level of FGF21 decreased by 50% in each group (for AP diet P < .0002; for PP diet P < .0002); decrease in FGF21 correlated with loss of hepatic fat. In gene expression analyses of adipose tissue, expression of the FGF21 receptor cofactor \u03b2-klotho was associated with reduced expression of genes encoding lipolytic and lipogenic proteins. In patients on each diet, levels of hepatic enzymes and markers of inflammation decreased, insulin sensitivity increased, and serum level of keratin 18 decreased. CONCLUSIONS: In a prospective study of patients with type 2 diabetes, we found diets high in protein (either animal or plant) significantly reduced liver fat independently of body weight, and reduced markers of insulin resistance and hepatic necroinflammation. The diets appear to mediate these changes via lipolytic and lipogenic pathways in adipose tissue. Negative effects of BCAA or methionine were not detectable. FGF21 level appears to be a marker of metabolic improvement. ClinicalTrials.gov ID NCT02402985."
+  },
+  {
+   "key": "Sluik2019Protein",
+   "title": "Protein intake and the incidence of pre-diabetes and diabetes in 4 population-based studies: the PREVIEW project.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Sluik, Diewertje",
+   "abstract": "BACKGROUND: Data on the relationship between protein intake and the risk of type 2 diabetes are conflicting. OBJECTIVE: We studied prospective associations between the intake of total, plant-based, and animal protein and the risk of pre-diabetes and diabetes in 4 population-based studies included in the PREVIEW project. METHODS: Analyses were conducted with the use of data from 3 European cohorts and 1 Canadian cohort, including 78,851 participants. Protein intake was assessed through the use of harmonized data from food-frequency questionnaires or 3-d dietary records. Cohort-specific incidence ratios (IRs) were estimated for pre-diabetes and diabetes, adjusting for general characteristics, lifestyle and dietary factors, disease history, and body mass index (BMI) and waist circumference; results were pooled based on a random-effects meta-analysis. RESULTS: Higher total protein intake (g \u00b7 kg-1 \u00b7 d-1) was associated with lower incidences of pre-diabetes and diabetes (pooled IRs: 0.84; 95% CI: 0.82, 0.87 and 0.49; 95% CI: 0.28, 0.83, respectively); plant-based protein intake was the main determinant (pooled IRs: 0.83; 95% CI: 0.81, 0.86 and 0.53; 95% CI: 0.36, 0.76, respectively). Substituting 2 energy percentage (E%) protein at the expense of carbohydrates revealed increased risks of pre-diabetes and diabetes (pooled IRs: 1.04; 95% CI: 1.01, 1.07 and 1.09; 95% CI: 1.01, 1.18, respectively). Except for the associations between intakes of total protein and plant-based protein (g \u00b7 kg-1 \u00b7 d-1) and diabetes, all other associations became nonsignificant after adjustment for BMI and waist circumference. CONCLUSIONS: Higher protein intake (g \u00b7 kg-1 \u00b7 d-1) was associated with a lower risk of pre-diabetes and diabetes. Associations were substantially attenuated after adjustments for BMI and waist circumference, which demonstrates a crucial role for adiposity and may account for previous conflicting findings. This study was registered at ISRCTN as ISRCTN31174892."
+  },
+  {
+   "key": "Chen2020Associations",
+   "title": "Associations of specific dietary protein with longitudinal insulin resistance, prediabetes and type 2 diabetes: The Rotterdam Study.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2020,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Chen, Zhangling",
+   "abstract": "BACKGROUND & AIMS: High protein intake has been linked to increased type 2 diabetes (T2D) risk. However, if this association differs by protein from specific food sources, and if a habitual high protein intake affects insulin resistance and prediabetes risk are largely unknown. We aimed to investigate associations between protein intake from different food sources with longitudinal insulin resistance, and risk of prediabetes and T2D. METHODS: Our analyses included 6822 participants aged \u226545 years without diabetes at baseline in three sub-cohorts of the prospective population-based Rotterdam Study. We measured protein intake at baseline using food-frequency questionnaires. Data on longitudinal homeostatic model assessment of insulin resistance (HOMA-IR), and incidence of prediabetes and T2D were available from 1993 to 2014. RESULTS: During follow-up, we documented 931 prediabetes cases and 643 T2D cases. After adjusting for sociodemographic, lifestyle, and dietary factors, higher total protein intake was associated with higher longitudinal HOMA-IR and with higher risk of prediabetes and T2D (per 5% increment in energy from protein at the expense of carbohydrate, for HOMA-IR: \u03b2\u00a0=\u00a00.10, (95%CI 0.07, 0.12); for prediabetes: HR\u00a0=\u00a01.34 (1.24 1.44); for T2D: HR\u00a0=\u00a01.37 (1.26, 1.49)). These associations were mainly driven by total animal protein (for HOMA-IR: 0.10 (0.07, 0.12); for prediabetes: 1.35 (1.24, 1.45); for T2D: 1.37 (1.26; 1.49)). The harmful associations of total animal protein were contributed to by protein from meat, fish, and dairy (e.g. for HOMA-IR: protein from meat, 0.13 (0.10, 0.17); from fish, 0.08 (0.03, 0.13); from dairy, 0.04 (0.0003, 0.08)). After additional adjustment for longitudinal waist circumference, associations of total protein and total animal protein with longitudinal HOMA-IR and prediabetes risk were attenuated, but remained statistically significant. Total plant protein, as well as protein from legumes and nuts, from grains, from potatoes, or from fruits and vegetables, was not associated with any of the outcomes. CONCLUSIONS: Higher intake of animal protein, from meat, dairy and fish food sources, is associated with higher longitudinal insulin resistance and risk of prediabetes and T2D, which may be partly mediated by obesity over time. Furthermore, plant protein from different sources is not related to insulin resistance, and risk of prediabetes and T2D. Our findings highlight the importance of specific protein food sources and that habitual high animal protein intake may already in early stages be harmful in the development of T2D."
+  },
+  {
+   "key": "Tabaeifard2024Association",
+   "title": "Association between protein intake and risk of gestational diabetes mellitus: A systematic review and dose-response meta-analysis of cohort studies.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Tabaeifard, Razieh",
+   "abstract": "BACKGROUND: Gestational diabetes mellitus (GDM) is a common condition in pregnancy, the prevalence of which has increased. Identifying modifiable risk factors for GDM, such as dietary factors, could prevent or delay the onset of the condition. Our goal was to perform a comprehensive meta-analysis of cohort studies, to summarize the current evidence on the relationship between total, animal, and plant protein intake during pregnancy, as well as pre-pregnancy protein intake, and the risk of GDM. METHODS: A literature search was completed using Scopus, PubMed, Web of Science, and Google Scholar up to January 2023 and references of retrieved relevant articles. Observational studies examining the association between the consumption of dietary protein from different sources in pre-pregnancy or/and during pregnancy and the risk of GDM were included. To combine effect sizes for the comparison between the highest and lowest categories of protein intake, a random effects model was utilized. Dose-response relationships were investigated using a 1-stage random-effects model. RESULTS: 8 observational studies were included in the systematic review and 5 prospective cohort studies in the meta-analysis, involving a total of 24,160 participants and 2450 cases of GDM. The analysis revealed a significant association between total protein intake during pregnancy and an elevated risk of GDM (relative risk (RR): 2.24, 95\u00a0% confidence interval (CI): 1.67-3.00, P\u00a0=\u00a00.000). Conversely, no significant association was found between total protein intake before pregnancy and the risk of GDM. Both animal protein intake before pregnancy (RR: 1.47, 95\u00a0% CI: 1.06-2.03, P\u00a0=\u00a00.021) and during pregnancy (RR; 2.31, 95\u00a0% CI: 1.43-3.73, P\u00a0=\u00a00.001) showed a significant association with GDM. Interestingly, there was no significant association between the consumption of plant protein both before and during pregnancy and the risk of GDM. Further analysis revealed that an additional 5\u00a0% energy from total protein and animal protein per day was associated with a 24\u00a0% and 32\u00a0% before and 114\u00a0% and 67\u00a0% increased risk of GDM during pregnancy respectively. CONCLUSION: In conclusion, consumption of animal protein and total protein before pregnancy is associated with an increased risk of GDM, although the association is not significant for total protein. Conversely, plant protein intake is linked to a decreased risk of GDM, however, the results are not significant. The intake of any protein type (plant/animal/total) during pregnancy is associated with an elevated risk of GDM, with this association being statistically insignificant for plant protein. Further cohort studies are required to validate the findings presented in this study. REGISTRATION: PROSPERO (CRD42023396215)."
+  },
+  {
+   "key": "Kahleova2018A",
+   "title": "A plant-based diet in overweight individuals in a 16-week randomized clinical trial: metabolic benefits of plant protein.",
+   "journal": "Nutrition & diabetes",
+   "year": 2018,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Kahleova, Hana",
+   "abstract": "BACKGROUND AND OBJECTIVES: A plant-based diet is an effective strategy in the treatment of obesity. In this 16-week randomized clinical trial, we tested the effect of a plant-based diet on body composition and insulin resistance. As a part of this trial, we investigated the role of plant protein on these outcomes. SUBJECTS AND METHODS: Overweight participants (n\u2009=\u200975) were randomized to follow a plant-based (n\u2009=\u200938) or a control diet (n\u2009=\u200937). Dual X-ray Absorptiometry assessed body composition, Homeostasis Model Assessment (HOMA-IR) assessed insulin resistance, and a linear regression model was used to test the relationship between protein intake, body composition, and insulin resistance. RESULTS: The plant-based vegan diet proved to be superior to the control diet in improving body weight, fat mass, and insulin resistance markers. Only the vegan group showed significant reductions in body weight (treatment effect -6.5 [95% CI -8.9 to -4.1] kg; Gxt, p\u2009<\u20090.001), fat mass (treatment effect -4.3 [95% CI -5.4 to -3.2] kg; Gxt, p\u2009<\u20090.001), and HOMA-IR (treatment effect -1.0 [95% CI -1.2 to -0.8]; Gxt, p\u2009=\u20090.004). The decrease in fat mass was associated with an increased intake of plant protein and decreased intake of animal protein (r\u2009=\u2009-0.30, p\u2009=\u20090.011; and r\u2009=\u2009+0.39, p\u2009=\u20090.001, respectively). In particular, decreased % leucine intake was associated with a decrease in fat mass (r\u2009=\u2009+0.40; p\u2009<\u20090.001), in both unadjusted and adjusted models for changes in BMI and energy intake. In addition, decreased % histidine intake was associated with a decrease in insulin resistance (r\u2009=\u2009+0.38; p\u2009=\u20090.003), also independent of changes in BMI and energy intake. CONCLUSIONS: These findings provide evidence that plant protein, as a part of a plant-based diet, and the resulting limitation of leucine and histidine intake are associated with improvements in body composition and reductions in both body weight and insulin resistance."
+  },
+  {
+   "key": "Lee2022Association",
+   "title": "Association of animal and plant protein intakes with biomarkers of insulin and insulin-like growth factor axis.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Lee, Dong Hoon",
+   "abstract": "BACKGROUND & AIMS: Insulin and insulin-like growth factor (IGF)-1 signaling is a proposed mechanism linking dietary protein and major chronic diseases. However, it is unclear whether animal and plant proteins are associated with biomarkers of insulin and IGF axis. METHODS: We analyzed a total of 14,709 participants from Nurses' Health Study and Health Professionals Follow-up Study who had provided a blood sample. Detailed dietary information was assessed using validated food frequency questionnaires. We assessed C-peptide, insulin, IGF-1, and IGF binding proteins (BP). Multivariable-adjusted linear regressions were used to examine associations of animal and plant protein intake with biomarkers after adjusting for confounders. RESULTS: The medians (5th-95th percentiles) of animal and plant protein intake (% of total energy) were 13% (8-19%) and 5% (4-7%), respectively. Compared to participants in the lowest quintile, those in the highest quintile of animal protein had 4.8% (95% CI: 1.9, 7.9; P-trend<0.001) higher concentration of IGF-1 and -7.2% (95% CI:\u00a0-14.8, 1.1; P for trend\u00a0=\u00a00.03) and\u00a0-11.8% (95% CI:\u00a0-20.6,\u00a0-1.9; P-trend<0.001) lower concentration of IGFBP-1 and IGFBP-2, respectively, after adjustment for major lifestyle factors and diet quality. In contrast, no association was observed between animal protein intake and C-peptide, insulin and IGFBP-3. The associations were restricted to participants with at least one unhealthy lifestyle risk factor (i.e., overweight/obese, physical inactivity, smoking, and heavy alcohol intake). Plant protein tended to be strongly associated with numerous biomarkers in age-adjusted analyses but these became largely attenuated or non-significant in multivariable adjustment. Plant protein intake remained positively associated with IGF-1 (P-trend\u00a0=\u00a00.002) and possibly IGFBP-1 (P-trend\u00a0=\u00a00.02) after multivariable adjustment. Substitution of plant protein with animal protein sources was associated with lower IGFBP-1. In additional analysis, IGF-1 and IGFBPs were estimated to mediate approximately 5-20% of the association between animal protein and type 2 diabetes. CONCLUSIONS: Higher animal protein intake was associated with higher IGF-1 and lower IGFBP-1 and IGFBP-2, whereas higher plant protein intake was associated with higher IGF-1 and IGFBP-1."
+  }
+ ],
+ "all_keys": [
+  {
+   "key": "Song2016Association",
+   "title": "Association of Animal and Plant Protein Intake With All-Cause and Cause-Specific Mortality.",
+   "journal": "JAMA internal medicine",
+   "year": 2016,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Song, Mingyang"
+  },
+  {
+   "key": "Huang2020Association",
+   "title": "Association Between Plant and Animal Protein Intake and Overall and Cause-Specific Mortality.",
+   "journal": "JAMA internal medicine",
+   "year": 2020,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Huang, Jiaqi"
+  },
+  {
+   "key": "Budhathoki2019Association",
+   "title": "Association of Animal and Plant Protein Intake With All-Cause and Cause-Specific Mortality in a Japanese Cohort.",
+   "journal": "JAMA internal medicine",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Budhathoki, Sanjeev"
+  },
+  {
+   "key": "Tharrey2018Patterns",
+   "title": "Patterns of plant and animal protein intake are strongly associated with cardiovascular mortality: the Adventist Health Study-2 cohort.",
+   "journal": "International journal of epidemiology",
+   "year": 2018,
+   "quartile": "Q2",
+   "theme": "mortality",
+   "first_author": "Tharrey, Marion"
+  },
+  {
+   "key": "Chen2020Dietary",
+   "title": "Dietary protein intake and all-cause and cause-specific mortality: results from the Rotterdam Study and a meta-analysis of prospective cohort studies.",
+   "journal": "European journal of epidemiology",
+   "year": 2020,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Chen, Zhangling"
+  },
+  {
+   "key": "Virtanen2019Dietary",
+   "title": "Dietary proteins and protein sources and risk of death: the Kuopio Ischaemic Heart Disease Risk Factor Study.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Virtanen, Heli E K"
+  },
+  {
+   "key": "Andrews2025Associations",
+   "title": "Associations between national plant-based vs animal-based protein supplies and age-specific mortality in human populations.",
+   "journal": "Nature communications",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Andrews, Caitlin J"
+  },
+  {
+   "key": "Fahimeh2023Differences",
+   "title": "Differences in all-cause mortality risk associated with animal and plant dietary protein sources consumption",
+   "journal": "Scientific Reports",
+   "year": 2023,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Fahimeh Haghighatdoost"
+  },
+  {
+   "key": "BarrantesEspinola2026Isocaloric",
+   "title": "Isocaloric substitution of animal protein with plant protein and its impact on all-cause, cardiovascular, and cancer mortality: A systematic review and meta-analysis.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2026,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Barrantes-Espinola, Gabriel"
+  },
+  {
+   "key": "Meroo2022Animal",
+   "title": "Animal Protein Intake Is Inversely Associated With Mortality in Older Adults: The InCHIANTI Study.",
+   "journal": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+   "year": 2022,
+   "quartile": "Q2",
+   "theme": "mortality",
+   "first_author": "Mero\u00f1o, Tom\u00e1s"
+  },
+  {
+   "key": "Qi2020Associations",
+   "title": "Associations of dietary protein intake with all-cause, cardiovascular disease, and cancer mortality: A systematic review and meta-analysis of cohort studies.",
+   "journal": "Nutrition, metabolism, and cardiovascular diseases : NMCD",
+   "year": 2020,
+   "quartile": "Q2",
+   "theme": "mortality",
+   "first_author": "Qi, Xiang-Xiu"
+  },
+  {
+   "key": "MartnezTabar2026High",
+   "title": "High plant protein intake decreases all-cause mortality in the \"Seguimiento Universidad de Navarra\" (SUN) cohort European journal of nutrition.",
+   "journal": "European journal of nutrition",
+   "year": 2026,
+   "quartile": "Q2",
+   "theme": "mortality",
+   "first_author": "Mart\u00ednez-Tabar, Ainara"
+  },
+  {
+   "key": "Katagiri2022Total",
+   "title": "Total, animal, and plant protein intake and pneumonia mortality in the Japan Public Health Center-based Prospective Study.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Katagiri, Ryoko"
+  },
+  {
+   "key": "Li2017Effect",
+   "title": "Effect of Plant Protein on Blood Lipids: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "journal": "Journal of the American Heart Association",
+   "year": 2017,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Li, Siying S"
+  },
+  {
+   "key": "Mariotti2019Animal",
+   "title": "Animal and Plant Protein Sources and Cardiometabolic Health.",
+   "journal": "Advances in nutrition (Bethesda, Md.)",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Mariotti, Fran\u00e7ois"
+  },
+  {
+   "key": "Christel2023Animal",
+   "title": "Animal versus plant-based protein and risk of cardiovascular disease and type 2 diabetes: a systematic review of randomized controlled trials and prospective cohort studies",
+   "journal": "Food & Nutrition Research",
+   "year": 2023,
+   "quartile": "Q2",
+   "theme": "cardiovascular",
+   "first_author": "Christel J. E. Lamberg-Allardt"
+  },
+  {
+   "key": "Glenn2024Dietary",
+   "title": "Dietary plant-to-animal protein ratio and risk of cardiovascular disease in 3 prospective cohorts.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Glenn, Andrea J"
+  },
+  {
+   "key": "Zheng2024Dietary",
+   "title": "Dietary intake of plant- and animal-derived protein and incident cardiovascular diseases: the pan-European EPIC-CVD case-cohort study.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Zheng, Ju-Sheng"
+  },
+  {
+   "key": "Virtanen2018Intake",
+   "title": "Intake of Different Dietary Proteins and Risk of Heart Failure in Men: The Kuopio Ischaemic Heart Disease Risk Factor Study.",
+   "journal": "Circulation. Heart failure",
+   "year": 2018,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Virtanen, Heli E K"
+  },
+  {
+   "key": "Egert2025Protein",
+   "title": "Protein intake and cardiovascular diseases: an umbrella review of systematic reviews for the evidence-based guideline on protein intake of the German Nutrition Society.",
+   "journal": "European journal of nutrition",
+   "year": 2025,
+   "quartile": "Q2",
+   "theme": "cardiovascular",
+   "first_author": "Egert, Sarah"
+  },
+  {
+   "key": "Boeing2024Dietary",
+   "title": "Dietary protein and blood pressure: an umbrella review of systematic reviews and evaluation of the evidence.",
+   "journal": "European journal of nutrition",
+   "year": 2024,
+   "quartile": "Q2",
+   "theme": "cardiovascular",
+   "first_author": "Boeing, Heiner"
+  },
+  {
+   "key": "Mousavi2022Dietary",
+   "title": "Dietary intake of total, animal and plant proteins and the risk of coronary heart disease and hypertension: a systematic review and dose-response meta-analysis of prospective cohort studies.",
+   "journal": "Critical reviews in food science and nutrition",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Mousavi, Seyed Mohammad"
+  },
+  {
+   "key": "Tark2025Dietary",
+   "title": "Dietary Intake of Protein by Food Source and Incident Hypertension Among Diverse US Adults: The MESA Study.",
+   "journal": "Journal of the American Heart Association",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Tark, Ji Yun"
+  },
+  {
+   "key": "Yao2025Impact",
+   "title": "Impact of Quantity and Type of Dietary Protein on Cardiovascular Disease Risk Factors Using Standard and Network Meta-analyses of Randomized Controlled Trials.",
+   "journal": "Nutrition reviews",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Yao, Yueying"
+  },
+  {
+   "key": "Erlich2024A",
+   "title": "A systematic review and meta-analysis of randomized trials of substituting soymilk for cow's milk and intermediate cardiometabolic outcomes: understanding the impact of dairy alternatives in the transition to plant-based diets on cardiometabolic health.",
+   "journal": "BMC medicine",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Erlich, M N"
+  },
+  {
+   "key": "Yang2021Circulating",
+   "title": "Circulating trimethylamine N-oxide in association with diet and cardiometabolic biomarkers: an international pooled analysis.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2021,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Yang, Jae Jeong"
+  },
+  {
+   "key": "Tian2017Dietary",
+   "title": "Dietary Protein Consumption and the Risk of Type 2 Diabetes: A Systematic Review and Meta-Analysis of Cohort Studies.",
+   "journal": "Nutrients",
+   "year": 2017,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Tian, Shuang"
+  },
+  {
+   "key": "Fan2019Dietary",
+   "title": "Dietary Protein Consumption and the Risk of Type 2 Diabetes: ADose-Response Meta-Analysis of Prospective Studies.",
+   "journal": "Nutrients",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Fan, Mengying"
+  },
+  {
+   "key": "Fotouhi2024Association",
+   "title": "Association between total, animal, and plant protein intake and type 2 diabetes risk in adults: A systematic review and dose-response meta-analysis of prospective cohort studies.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Fotouhi Ardakani, Amirmahdi"
+  },
+  {
+   "key": "Schulze2024Protein",
+   "title": "Protein intake and type 2 diabetes mellitus: an umbrella review of systematic reviews for the evidence-based guideline for protein intake of the German Nutrition Society.",
+   "journal": "European journal of nutrition",
+   "year": 2024,
+   "quartile": "Q2",
+   "theme": "diabetes_metabolic",
+   "first_author": "Schulze, Matthias B"
+  },
+  {
+   "key": "ChalvonDemersay2017A",
+   "title": "A Systematic Review of the Effects of Plant Compared with Animal Protein Sources on Features of Metabolic Syndrome.",
+   "journal": "The Journal of nutrition",
+   "year": 2017,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Chalvon-Demersay, Tristan"
+  },
+  {
+   "key": "Markova2017Isocaloric",
+   "title": "Isocaloric Diets High in Animal or Plant Protein Reduce Liver Fat and Inflammation in Individuals With Type 2 Diabetes.",
+   "journal": "Gastroenterology",
+   "year": 2017,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Markova, Mariya"
+  },
+  {
+   "key": "Sluik2019Protein",
+   "title": "Protein intake and the incidence of pre-diabetes and diabetes in 4 population-based studies: the PREVIEW project.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Sluik, Diewertje"
+  },
+  {
+   "key": "Chen2020Associations",
+   "title": "Associations of specific dietary protein with longitudinal insulin resistance, prediabetes and type 2 diabetes: The Rotterdam Study.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2020,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Chen, Zhangling"
+  },
+  {
+   "key": "Tabaeifard2024Association",
+   "title": "Association between protein intake and risk of gestational diabetes mellitus: A systematic review and dose-response meta-analysis of cohort studies.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Tabaeifard, Razieh"
+  },
+  {
+   "key": "Kahleova2018A",
+   "title": "A plant-based diet in overweight individuals in a 16-week randomized clinical trial: metabolic benefits of plant protein.",
+   "journal": "Nutrition & diabetes",
+   "year": 2018,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Kahleova, Hana"
+  },
+  {
+   "key": "Lee2022Association",
+   "title": "Association of animal and plant protein intakes with biomarkers of insulin and insulin-like growth factor axis.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Lee, Dong Hoon"
+  },
+  {
+   "key": "CarballoCasla2024Protein",
+   "title": "Protein Intake and Mortality in Older Adults With Chronic Kidney Disease.",
+   "journal": "JAMA network open",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "kidney",
+   "first_author": "Carballo-Casla, Adri\u00e1n"
+  },
+  {
+   "key": "Yu2024Association",
+   "title": "Association between dietary protein intake and risk of chronic kidney disease: a systematic review and meta-analysis",
+   "journal": "Frontiers in Nutrition",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "kidney",
+   "first_author": "Yu Cheng"
+  },
+  {
+   "key": "Sepide2025Dietary",
+   "title": "Dietary intake of total, animal, and plant proteins and risk of chronic kidney disease: systematic review and dose-response meta-analysis of prospective cohort studies",
+   "journal": "BMC Nutrition",
+   "year": 2025,
+   "quartile": "Q2",
+   "theme": "kidney",
+   "first_author": "Sepide Talebi"
+  },
+  {
+   "key": "Chen2016The",
+   "title": "The Associations of Plant Protein Intake With All-Cause Mortality in CKD.",
+   "journal": "American journal of kidney diseases : the official journal of the National Kidney Foundation",
+   "year": 2016,
+   "quartile": "Q1",
+   "theme": "kidney",
+   "first_author": "Chen, Xiaorui"
+  },
+  {
+   "key": "Milou2019High",
+   "title": "High Dietary Intake of Vegetable Protein Is Associated With Lower Prevalence of Renal Function Impairment: Results of the Dutch DIALECT-1 Cohort",
+   "journal": "Kidney International Reports",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "kidney",
+   "first_author": "Milou M. Oosterwijk"
+  },
+  {
+   "key": "Picard2021The",
+   "title": "The Impact of Protein Type on Phosphorus Intake, Serum Phosphate Concentrations, and Nutrition Status in Adults with Chronic Kidney Disease: A Critical Review.",
+   "journal": "Advances in nutrition (Bethesda, Md.)",
+   "year": 2021,
+   "quartile": "Q1",
+   "theme": "kidney",
+   "first_author": "Picard, Kelly"
+  },
+  {
+   "key": "Lim2021Animal",
+   "title": "Animal Protein versus Plant Protein in Supporting Lean Mass and Muscle Strength: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "journal": "Nutrients",
+   "year": 2021,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Lim, Meng Thiam"
+  },
+  {
+   "key": "ReidMcCann2025Effect",
+   "title": "Effect of Plant Versus Animal Protein on Muscle Mass, Strength, Physical Performance, and Sarcopenia: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+   "journal": "Nutrition reviews",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Reid-McCann, Rachel J"
+  },
+  {
+   "key": "Struijk2022Protein",
+   "title": "Protein intake and risk of frailty among older women in the Nurses' Health Study.",
+   "journal": "Journal of cachexia, sarcopenia and muscle",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Struijk, Ellen A"
+  },
+  {
+   "key": "VzquezFernndez2025Plant",
+   "title": "Plant and Animal Protein Intake and Transitions From Multimorbidity to Frailty and Mortality in Older Adults.",
+   "journal": "Journal of cachexia, sarcopenia and muscle",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "V\u00e1zquez-Fern\u00e1ndez, Aitana"
+  },
+  {
+   "key": "Zheng2022The",
+   "title": "The Isocaloric Substitution of Plant-Based and Animal-Based Protein in Relation to Aging-Related Health Outcomes: A Systematic Review.",
+   "journal": "Nutrients",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Zheng, Jiali"
+  },
+  {
+   "key": "ShamsWhite2018Animal",
+   "title": "Animal versus plant protein and adult bone health: A systematic review and meta-analysis from the National Osteoporosis Foundation.",
+   "journal": "PloS one",
+   "year": 2018,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Shams-White, Marissa M"
+  },
+  {
+   "key": "Itkonen2021Partial",
+   "title": "Partial Replacement of Animal Proteins with Plant Proteins for 12 Weeks Accelerates Bone Turnover Among Healthy Adults: A Randomized Clinical Trial.",
+   "journal": "The Journal of nutrition",
+   "year": 2021,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Itkonen, Suvi T"
+  },
+  {
+   "key": "Domi2025A",
+   "title": "A Well-Balanced Vegan Diet Does not Compromise Daily Mixed Muscle Protein Synthesis Rates when Compared with an Omnivorous Diet in Active Older Adults: A Randomized Controlled Cross-Over Trial.",
+   "journal": "The Journal of nutrition",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Domi\u0107, Jacintha"
+  },
+  {
+   "key": "van2026Effects",
+   "title": "Effects of a self-selected vegetarian compared with an omnivorous diet on protein intake and muscle mass in older adults during resistance exercise: the IMPACT randomized controlled trial.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2026,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "van Oppenraaij, Sophie L"
+  },
+  {
+   "key": "Wu2025Dietary",
+   "title": "Dietary protein intake and body composition, sarcopenia and sarcopenic obesity: A prospective population-based study.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Wu, Yahong"
+  },
+  {
+   "key": "Sabina2022Dietary",
+   "title": "Dietary Intakes of Animal and Plant Proteins and Risk of Colorectal Cancer: The EPIC-Italy Cohort",
+   "journal": "Cancers",
+   "year": 2022,
+   "quartile": "Q2",
+   "theme": "cancer",
+   "first_author": "Sabina Sieri"
+  },
+  {
+   "key": "Beigrezaei2024The",
+   "title": "The association between animal protein, plant protein, and their substitution with bladder cancer risk: a pooled analysis of 10 cohort studies.",
+   "journal": "European journal of nutrition",
+   "year": 2024,
+   "quartile": "Q2",
+   "theme": "cancer",
+   "first_author": "Beigrezaei, Sara"
+  },
+  {
+   "key": "Shiraseb2025Dietary",
+   "title": "Dietary Intake of Animal and Plant Proteins and Risk of Gastrointestinal Cancer Mortality: Results from the Golestan Cohort Study.",
+   "journal": "The Journal of nutrition",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "cancer",
+   "first_author": "Shiraseb, Farideh"
+  },
+  {
+   "key": "Lpine2021A",
+   "title": "A Scoping Review: Metabolomics Signatures Associated with Animal and Plant Protein Intake and Their Potential Relation with Cardiometabolic Risk.",
+   "journal": "Advances in nutrition (Bethesda, Md.)",
+   "year": 2021,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "L\u00e9pine, Ga\u00efa"
+  },
+  {
+   "key": "Elie2022Plant",
+   "title": "Plant and Animal Protein Intakes Largely Explain the Nutritional Quality and Health Value of Diets Higher in Plants: A Path Analysis in French Adults",
+   "journal": "Frontiers in Nutrition",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "Elie Perraud"
+  },
+  {
+   "key": "Francesco2024Redefining",
+   "title": "Redefining Protein Quality: Integrating Health Outcomes and Environmental Impacts in the Plant-Animal Protein Debate",
+   "journal": "Foods",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "Francesco Visioli"
+  },
+  {
+   "key": "Lpine2024Increasing",
+   "title": "Increasing plant protein in the diet induces changes in the plasma metabolome that may be beneficial for metabolic health. A randomized crossover study in males.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "L\u00e9pine, Ga\u00efa"
+  },
+  {
+   "key": "Pivrinta2020Replacing",
+   "title": "Replacing Animal-Based Proteins with Plant-Based Proteins Changes the Composition of a Whole Nordic Diet-A Randomised Clinical Trial in Healthy Finnish Adults.",
+   "journal": "Nutrients",
+   "year": 2020,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "P\u00e4iv\u00e4rinta, Essi"
+  }
+ ]
+}

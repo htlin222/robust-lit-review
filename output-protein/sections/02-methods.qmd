@@ -1,0 +1,105 @@
+# Methods
+
+## Protocol and Reporting
+
+This review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 statement. The protocol was not prospectively registered. The full search, deduplication, screening, journal-quality and DOI-verification run is reproducible from the script `output-protein/pipeline_run.py`, and every intermediate dataset (`data/prisma.json`, `data/eligible.json`, `data/selected.json`) is archived with the manuscript.
+
+## Eligibility Criteria
+
+Eligibility was defined using a PICO framework. The **population** was humans of any age, both general populations and people with specific conditions such as chronic kidney disease, type 2 diabetes or older age. The **exposure** was intake of plant protein, either absolute or as a share of energy, or the isocaloric substitution of plant for animal protein. The **comparator** was animal protein intake. The **outcomes** were all-cause and cause-specific mortality, cardiovascular disease and its risk factors (lipids, blood pressure), type 2 diabetes and metabolic syndrome, kidney function and chronic kidney disease, muscle mass, strength, sarcopenia, frailty and bone health, and cancer. Eligible designs were prospective cohorts, case-cohort and pooled analyses, randomized controlled trials (RCTs), and systematic reviews, meta-analyses and umbrella reviews; cross-sectional studies were retained only where they addressed an outcome with little prospective evidence. We required an English-language, peer-reviewed article published between 1 January 2016 and 31 December 2026 with a resolvable digital object identifier (DOI) and an available abstract.
+
+We excluded animal, in vitro and feed-science studies; articles on food technology or protein processing that did not report a human health outcome; articles that did not contrast plant with animal protein; and records without an abstract or DOI.
+
+## Information Sources and Search Strategy
+
+Two sources were searched on 7 December 2026. PubMed was queried through the NCBI E-utilities interface. OpenAlex, an open bibliographic index covering more than 250 million works and drawing on Crossref, PubMed and institutional repositories, was used as a multidisciplinary complement. Scopus and Embase were planned but could not be searched because no institutional API access was available in the execution environment. This is a deviation from the pipeline's standard three-database design.
+
+The PubMed strategy combined three concept blocks with Boolean operators, using title/abstract free text and MeSH headings:
+
+```
+#1 "plant protein"[tiab] OR "plant-based protein"[tiab] OR "vegetable protein"[tiab]
+   OR "Plant Proteins, Dietary"[mh]
+#2 "animal protein"[tiab] OR "Animal Proteins, Dietary"[mh]
+#3 mortality OR cardiovascular OR diabetes OR cancer OR kidney OR "blood pressure"
+   OR cholesterol OR bone OR muscle OR sarcopenia OR frailty OR "body weight"  [tiab]
+Core query:          #1 AND #2 AND #3 AND humans[mh] AND english[la] AND 2016:2026[pdat]
+Substitution query:  #1 AND (substitut*[tiab] OR replac*[tiab]) AND #3 AND (limits as above)
+```
+
+OpenAlex was searched with the relevance-ranked phrase *"plant protein animal protein intake mortality cardiovascular diabetes"*, restricted to journal articles and reviews in English published 2016–2026. The top 300 records by relevance were retrieved, and abstracts were reconstructed from the OpenAlex inverted index.
+
+## Selection Process
+
+Records from both sources were merged and deduplicated, first by case-normalised DOI and then by normalised title. Where duplicates were found, the richer abstract and all identifiers were kept. Title/abstract screening applied the eligibility rules as transparent, pre-specified pattern rules. A record had to mention both a plant-protein and an animal-protein exposure term, report at least one health-outcome term, and contain no non-human study marker. Screening rules and the reason each record was excluded are logged in `data/prisma.json`.
+
+## Journal Quality and Reference Verification
+
+Two automated quality gates were applied to the screened records:
+
+1. **Journal quality.** Each journal's 2-year mean citedness was retrieved from OpenAlex by ISSN and converted to a percentile-based quartile among all journals in the candidate set. Only journals in the first or second quartile (Q1/Q2) were retained. Journals whose quartile could not be confirmed were excluded (strict mode).
+2. **DOI verification.** Every remaining DOI had to resolve both in the Crossref registry and through the doi.org handle API. Records failing either check would have been excluded. None failed.
+
+From the 210 records that passed both gates, two levels of evidence were prioritised for synthesis. The first was systematic reviews, meta-analyses and umbrella reviews. The second was large prospective cohorts and randomized trials. Selection was balanced across seven outcome domains: mortality, cardiovascular, type 2 diabetes and metabolic health, kidney, musculoskeletal health and aging, cancer, and mechanisms and diet quality. Narrative reviews on food technology and small cross-sectional studies that duplicated better evidence were not carried forward.
+
+## Data Collection Process
+
+Data extraction was performed from titles, abstracts and bibliographic metadata. Section-specific evidence packets, containing each study's citation key, journal, year, quartile and full abstract, were generated by the pipeline and serve as the standardized data extraction form. Domain-specific extraction and drafting were carried out by large-language-model writing agents, each restricted to the studies of its outcome domain. Every reported number was then checked automatically against the source abstracts: all decimal effect estimates in the manuscript were confirmed to appear verbatim in an included abstract, and every citation key was confirmed to exist in the bibliography. No study authors were contacted, and full texts were not retrieved.
+
+## Data Items
+
+The **outcomes** sought were all-cause, cardiovascular and cancer mortality; incident cardiovascular disease, coronary heart disease, stroke and heart failure; LDL-cholesterol, non-HDL-cholesterol, apolipoprotein B and blood pressure; incident type 2 diabetes, gestational diabetes, insulin resistance and metabolic syndrome; chronic kidney disease, kidney function and mortality in CKD; lean mass, muscle strength, sarcopenia, frailty and bone mineral density; and cancer incidence. The other **variables** extracted were study design, cohort or trial name, country, sample size, demographics (age, sex, health status), follow-up duration, exposure definition (g/day, % energy, plant-to-animal ratio or substitution model), comparator, and adjustment set. Where a value was not reported in the abstract, it is shown as "NR".
+
+## Effect Measures
+
+Effect measures were recorded as reported. For cohort studies these were hazard ratios (HR), relative risks (RR) or odds ratios (OR) with 95% confidence intervals, expressed per increment of intake or per isocaloric substitution (typically 3% or 5% of energy, or 20 g/day). For trials they were mean differences (MD) or standardized mean differences (SMD) in intermediate markers. Where meta-analyses reported dose-response estimates, those were preferred.
+
+## Synthesis Methods
+
+Studies were eligible for each synthesis according to their outcome domain, with study-to-domain assignment fixed before writing. Data preparation consisted of harmonising the exposure direction so that results are framed as plant relative to animal protein, and of grouping substitution analyses separately from intake-category analyses. Because exposure metrics, comparators and outcome definitions were too heterogeneous for valid pooling, we used a structured narrative synthesis without meta-analysis (SWiM-style), organised thematically by outcome domain. Within each domain, pooled estimates from existing meta-analyses and umbrella reviews were given priority over individual cohorts, and randomised evidence on intermediate markers was presented separately from observational evidence on clinical endpoints. Results are displayed in summary tables (study-level mortality table; cross-domain evidence map in the Discussion) and in the PRISMA flow below. We explored heterogeneity qualitatively by examining subgroup patterns reported by the included studies: age group, the protein source substituted (processed versus unprocessed red meat, fish, dairy), the type of plant protein (legumes and nuts versus refined grains), sex, adiposity and lifestyle risk. No sensitivity analyses were performed, because no quantitative synthesis was undertaken.
+
+## Reporting Bias Assessment
+
+The risk of bias due to missing results (reporting bias) could not be assessed formally: funnel plots and Egger tests require a quantitative synthesis. We noted any publication bias assessments reported by the included meta-analyses, and we consider in the Discussion how selective publication of significant substitution results might affect the evidence.
+
+## Risk of Bias and Certainty Assessment
+
+A formal study-level risk-of-bias tool (for example, ROBINS-E or RoB 2) was not applied, which is a limitation of this automated review. Instead, the synthesis considers sources of bias inherent to the evidence base: measurement error in food-frequency questionnaires, residual confounding by the dietary and lifestyle correlates of protein source, reverse causation in older or diseased populations, and the choice of substitution reference. Certainty statements rely on the ratings that the included umbrella reviews and meta-analyses report, and on the authors' judgement where none were available; the latter is labelled as such.
+
+## Study Flow
+
+```{=latex}
+\begin{center}
+\small
+\begin{tabular}{|p{0.86\linewidth}|}
+\hline
+\textbf{Identification:} PubMed core $n=360$; PubMed substitution $n=110$; OpenAlex $n=300$; total $n=770$\\
+\hline
+\textbf{Duplicates removed:} $n=151$ \quad $\rightarrow$ records screened $n=619$\\
+\hline
+\textbf{Excluded at title/abstract ($n=342$):} no plant-vs-animal comparison 234; non-human 40; no abstract 31; no health outcome 28; no DOI 9\\
+\hline
+\textbf{Assessed for eligibility:} $n=277$ \quad $\rightarrow$ excluded, journal not Q1/Q2 or unrankable $n=67$; DOI unresolved $n=0$\\
+\hline
+\textbf{Eligible (Q1/Q2, DOI-verified):} $n=210$\\
+\hline
+\textbf{Included in synthesis:} $n=61$ (Q1 $n=50$, Q2 $n=11$) across 7 outcome domains\\
+\hline
+\end{tabular}
+\end{center}
+```
+
+::: {.content-visible unless-format="pdf"}
+| PRISMA stage | n |
+|---|---|
+| Records identified (PubMed core 360; substitution 110; OpenAlex 300) | 770 |
+| Duplicates removed | 151 |
+| Records screened | 619 |
+| Excluded at title/abstract (no plant-vs-animal comparison 234; non-human 40; no abstract 31; no health outcome 28; no DOI 9) | 342 |
+| Assessed for eligibility | 277 |
+| Excluded: journal not Q1/Q2 or unrankable | 67 |
+| Excluded: DOI unresolved | 0 |
+| Eligible (Q1/Q2, DOI-verified) | 210 |
+| Included in synthesis (Q1 50; Q2 11) | 61 |
+:::
+
+The 61 included studies were distributed across outcome domains as follows: mortality 13, cardiovascular 13, type 2 diabetes and metabolic health 11, muscle, bone and aging 10, kidney 6, mechanisms and diet quality 5, and cancer 3.

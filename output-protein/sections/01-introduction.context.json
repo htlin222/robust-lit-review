@@ -1,0 +1,626 @@
+{
+ "section": "01-introduction",
+ "articles": [
+  {
+   "key": "Lpine2021A",
+   "title": "A Scoping Review: Metabolomics Signatures Associated with Animal and Plant Protein Intake and Their Potential Relation with Cardiometabolic Risk.",
+   "journal": "Advances in nutrition (Bethesda, Md.)",
+   "year": 2021,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "L\u00e9pine, Ga\u00efa",
+   "abstract": "The dietary shift from animal protein (AP) to plant protein (PP) sources is encouraged for both environmental and health reasons. For instance, PPs are associated with lower cardiovascular and diabetes risks compared with APs, although the underlying mechanisms mostly remain unknown. Metabolomics is a valuable tool for globally and mechanistically characterizing the impact of AP and PP intake, given its unique ability to provide integrated signatures and specific biomarkers of metabolic effects through a comprehensive snapshot of metabolic status. This scoping review is aimed at gathering and analyzing the available metabolomics data associated with PP- and AP-rich diets, and discusses the metabolic effects underlying these metabolomics signatures and their potential implication for cardiometabolic health. We selected 24 human studies comparing the urine, plasma, or serum metabolomes associated with diets with contrasted AP and PP intakes. Among the 439 metabolites reported in those studies as able to discriminate AP- and PP-rich diets, 46 were considered to provide a robust level of evidence, according to a scoring system, especially amino acids (AAs) and AA-related products. Branched-chain amino acids, aromatic amino acids (AAAs), glutamate, short-chain acylcarnitines, and trimethylamine-N-oxide, which are known to be related to an increased cardiometabolic risk, were associated with AP-rich diets, whereas glycine (rather related to a reduced risk) was associated with PP-rich diets. Tricarboxylic acid (TCA) cycle intermediates and products from gut microbiota AAA degradation were also often reported, but the direction of their associations differed across studies. Overall, AP- and PP-rich diets result in different metabolomics signatures, with several metabolites being plausible candidates to explain some of their differential associations with cardiometabolic risk. Additional studies specifically focusing on protein type, with rigorous intake control, are needed to better characterize the associated metabolic phenotypes and understand how they could mediate differential AP and PP effects on cardiometabolic risk."
+  },
+  {
+   "key": "Elie2022Plant",
+   "title": "Plant and Animal Protein Intakes Largely Explain the Nutritional Quality and Health Value of Diets Higher in Plants: A Path Analysis in French Adults",
+   "journal": "Frontiers in Nutrition",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "Elie Perraud",
+   "abstract": "Diets higher in plants are associated with lower risks of chronic diseases. However, animal foods, which are rich in protein, are also rich in some important minerals and vitamins. Using data from a representative survey in France (INCA3, n = 1,125), we used path analyses as a mediation-like approach to decipher the importance of plant and animal proteins in the relationship between the plant-based diet index (PDI) and diet quality. We used three types of diet quality scores, namely, nutrient security, positive nutrient adequacy, and long-term mortality risk of four diet-related diseases (i.e., coronary heart disease, stroke, type 2 diabetes, and colorectal cancer). We identified positive and negative mediations, i.e., changes in plant/animal protein intake that are associated with changes in PDI, and favor or limit the association with the diet quality score. The PDI was positively associated with the risk of long-term mortality but not significantly with nutrient adequacy or nutrient security. A positive mediation by plant protein was found for all diet quality scores (specific indirect effects (SIEs) ranging from 0.04 to 0.10 SD). Conversely, the association between PDI and nutrient adequacy (but not nutrient security) was negatively mediated by animal protein intake (SIE: -0.06 SD). In further detailed models, the association between PDI and diet quality was mainly positively mediated by protein foods from the fruit-vegetables-legumes group (0.01 SD for the nutrient security and 0.02 SD for the nutrient adequacy) and whole grains (0.02 SD for the nutrient adequacy). Our data suggest that the positive impact of plant-based diets on diet quality is largely driven by higher intakes of plant protein foods, especially from fruits-vegetables-legumes and whole grains. Conversely, lower animal protein intake tends to limit the positive impact of plant-based diets on overall positive nutrient adequacy but not security. Protein sources appear critical to healthy plant-based diets."
+  },
+  {
+   "key": "Francesco2024Redefining",
+   "title": "Redefining Protein Quality: Integrating Health Outcomes and Environmental Impacts in the Plant-Animal Protein Debate",
+   "journal": "Foods",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "Francesco Visioli",
+   "abstract": "There is an ongoing debate about the relative merits of plant-based versus animal-based protein sources in terms of human health outcomes and environmental impacts. This viewpoint article reviews and synthesizes the current evidence comparing plant and animal protein sources on measures of human health like cardiovascular disease, cancer, and mortality risk, as well as environmental factors like greenhouse gas emissions, water use, and land requirements. Overall, greater consumption of plant protein sources like legumes, nuts, seeds, and whole grains is associated with reduced risks of cardiovascular diseases, some cancers, and mortality, especially compared to red and processed meats. Crucially, these health benefits align with the dramatically lower environmental footprints of plant proteins across measures like emissions, water use, and land use. However, evidence is mixed for some health outcomes, and more research is still needed. While blanket recommendations should be avoided, the convergence of health and environmental advantages suggests future dietary guidance should emphasize shifting toward more plant-based protein sources. However, evaluations must consider specific foods rather than broad categorizations. New protein production methods like precision fermentation may also reduce environmental impacts while maintaining adequate nutrition."
+  },
+  {
+   "key": "Lpine2024Increasing",
+   "title": "Increasing plant protein in the diet induces changes in the plasma metabolome that may be beneficial for metabolic health. A randomized crossover study in males.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "L\u00e9pine, Ga\u00efa",
+   "abstract": "BACKGROUND & AIM: Dietary shifts replacing animal protein (AP) with plant protein (PP) sources have been associated with lowering cardiometabolic risk (CMR), but underlying mechanisms are poorly characterized. This nutritional intervention aims to characterize the metabolic changes induced by diets containing different proportions of AP and PP sources in males at CMR. DESIGN: This study is a 4-week, crossover, randomized, controlled-feeding trial in which 19 males with CMR followed two diets providing either 36\u00a0% for the control diet (CON-D) or 64\u00a0% for the flexitarian diet (FLEX-D) of total protein intake from PP sources. Plasma nontargeted metabolomes (LC-MS method) were measured in the fasted state and after a high-fat challenge meal at the end of each intervention arm. Lipogenesis and protein synthesis fluxes, flow-mediated dilatation (FMD) and gluco-lipidic responses were assessed after the challenge meal. Data were analyzed with mixed models, and univariate and multivariate models for metabolomics data. RESULTS: In both arms CMR improved with time, with decreased body weight (-0.9\u00a0%), insulin resistant (-34\u00a0%, HOMA-IR, Homeostatic Model Assessment for Insulin Resistance) and low-density lipoproteins (LDL)-cholesterol (-11\u00a0%). Diet had no effect on FMD or metabolic fluxes, but a trend (0.05 <p\u00a0\u2264\u00a00.1) was observed for a stronger decrease in HOMA-IR and lower postprandial glucose after FLEX-D vs CON-D. The abundance of 21 and 37 metabolites differed between diets at fasted and fed states, respectively, including food intake biomarkers of AP (methylhistidine, eicosapentaenoic acid, hydroxyprolines) and PP sources (trigonelline, N-acetyl-ornithine). In fasted or fed states, indole acrylic acid and indole propionic acid, both products of tryptophan catabolism, were higher after FLEX-D vs CON-D, while the indispensable amino acids-related metabolites alpha-aminoadipic acid, hydroxymethylbutyric acids and propionylcarnitine were lower. In the postprandial state only, the \u03c9-oxidation products dodecanedioic, tetradecanedioic and hexadecanedioic acids were higher after FLEX-D vs CON-D. CONCLUSIONS: Despite little changes in risk factors after 4\u00a0wk, this study evidenced subtle metabolic adaptations in amino acids and lipid metabolism and gut microbiota activity occurring after higher PP source intake that may be beneficial to CMR. GOV STUDY IDENTIFIER: NCT04236518. CLINICAL TRIAL REGISTRY: NCT04236518 on ClinicalTrials.gov."
+  },
+  {
+   "key": "Pivrinta2020Replacing",
+   "title": "Replacing Animal-Based Proteins with Plant-Based Proteins Changes the Composition of a Whole Nordic Diet-A Randomised Clinical Trial in Healthy Finnish Adults.",
+   "journal": "Nutrients",
+   "year": 2020,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "P\u00e4iv\u00e4rinta, Essi",
+   "abstract": "Increased consumption of plant-based foods and decreased consumption of animal-based foods is recommended for healthy diets and sustainable food production. We investigated the effects of partial replacement of dietary animal proteins with plant-based ones on intake of energy-yielding nutrients, fibre, and plasma lipoproteins. This 12-week randomised clinical intervention comprised 107 women and 29 men (20-69 years) in three diet groups with different dietary protein compositions (\"ANIMAL\": Animal 70%/plant 30%; \"50/50\": Animal 50%/plant 50%; \"PLANT\": Animal 30%/plant 70%; all: Protein intake 17 E%). Nutrient intakes were assessed by 4-day food records. Saturated fat intake (E%) was lower and polyunsaturated fatty acid intake (E%) higher in the PLANT and 50/50 groups compared to the ANIMAL group (p < 0.001 for all). Fibre intake was higher in the PLANT (p \u02c2 0.001) and 50/50 (p = 0.012) groups. Total and LDL cholesterol were lower in the PLANT than in the ANIMAL group (p = 0.003 for both) but no differences in HDL cholesterol or triglycerides were observed (p > 0.05). Replacing animal protein with plant protein sources in the diet led to an increased fibre intake and improved dietary fat quality as well as blood lipoprotein profile. Flexitarian diets could provide healthy and more sustainable alternatives for the current, predominantly animal-based diets."
+  },
+  {
+   "key": "Song2016Association",
+   "title": "Association of Animal and Plant Protein Intake With All-Cause and Cause-Specific Mortality.",
+   "journal": "JAMA internal medicine",
+   "year": 2016,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Song, Mingyang",
+   "abstract": "IMPORTANCE: Defining what represents a macronutritionally balanced diet remains an open question and a high priority in nutrition research. Although the amount of protein may have specific effects, from a broader dietary perspective, the choice of protein sources will inevitably influence other components of diet and may be a critical determinant for the health outcome. OBJECTIVE: To examine the associations of animal and plant protein intake with the risk for mortality. DESIGN, SETTING, AND PARTICIPANTS: This prospective cohort study of US health care professionals included 131\u202f342 participants from the Nurses' Health Study (1980 to end of follow-up on June 1, 2012) and Health Professionals Follow-up Study (1986 to end of follow-up on January 31, 2012). Animal and plant protein intake was assessed by regularly updated validated food frequency questionnaires. Data were analyzed from June 20, 2014, to January 18, 2016. MAIN OUTCOMES AND MEASURES: Hazard ratios (HRs) for all-cause and cause-specific mortality. RESULTS: Of the 131\u202f342 participants, 85\u202f013 were women (64.7%) and 46\u202f329 were men (35.3%) (mean [SD] age, 49 [9] years). The median protein intake, as assessed by percentage of energy, was 14% for animal protein (5th-95th percentile, 9%-22%) and 4% for plant protein (5th-95th percentile, 2%-6%). After adjusting for major lifestyle and dietary risk factors, animal protein intake was not associated with all-cause mortality (HR, 1.02 per 10% energy increment; 95% CI, 0.98-1.05; P for trend\u2009=\u2009.33) but was associated with higher cardiovascular mortality (HR, 1.08 per 10% energy increment; 95% CI, 1.01-1.16; P for trend\u2009=\u2009.04). Plant protein was associated with lower all-cause mortality (HR, 0.90 per 3% energy increment; 95% CI, 0.86-0.95; P for trend\u2009<\u2009.001) and cardiovascular mortality (HR, 0.88 per 3% energy increment; 95% CI, 0.80-0.97; P for trend\u2009=\u2009.007). These associations were confined to participants with at least 1 unhealthy lifestyle factor based on smoking, heavy alcohol intake, overweight or obesity, and physical inactivity, but not evident among those without any of these risk factors. Replacing animal protein of various origins with plant protein was associated with lower mortality. In particular, the HRs for all-cause mortality were 0.66 (95% CI, 0.59-0.75) when 3% of energy from plant protein was substituted for an equivalent amount of protein from processed red meat, 0.88 (95% CI, 0.84-0.92) from unprocessed red meat, and 0.81 (95% CI, 0.75-0.88) from egg. CONCLUSIONS AND RELEVANCE: High animal protein intake was positively associated with cardiovascular mortality and high plant protein intake was inversely associated with all-cause and cardiovascular mortality, especially among individuals with at least 1 lifestyle risk factor. Substitution of plant protein for animal protein, especially that from processed red meat, was associated with lower mortality, suggesting the importance of protein source."
+  },
+  {
+   "key": "Mariotti2019Animal",
+   "title": "Animal and Plant Protein Sources and Cardiometabolic Health.",
+   "journal": "Advances in nutrition (Bethesda, Md.)",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Mariotti, Fran\u00e7ois",
+   "abstract": "The sources or types of protein in the diet have long been overlooked regarding their link to cardiometabolic health. The picture is complicated by the fact that animal and plant proteins are consumed along with other nutrients and substances which make up the \"protein package\" so plant and animal protein come with clear nutrient clusters. This review aimed at deciphering the relation between plant and animal protein and cardiometabolic health by examining different nutritional levels (such as amino acids, protein type, protein foods, protein patterns, and associated overall dietary and nutrient patterns) and varying levels of scientific evidence [basic science, randomized controlled trials (RCTs), observational data]. Plant protein in Western countries is a robust marker of nutrient adequacy of the diet, whereas the contribution of animal protein is highly heterogeneous. Yet recent data from large cohorts have confirmed that total and animal proteins are associated with the risk of cardiovascular disease and diabetes, even when fully adjusting for lifestyle and dietary or nutritional factors. Here again, there is marked variability depending on the type of animal protein. Protein from processed red meat and total red meat on the one hand, and from legumes, nuts, and seeds on the other, are often reported at the extremes of the risk range. RCTs using purified proteins have contributed little to the topic to date, inasmuch as the findings cannot readily be extrapolated to current or near-future diets, but RCTs studying whole protein foods have shown a beneficial effect of pulses. Despite the fact that many of the benefits of plant protein reported in observational or interventional studies may stem from the protein package that they convey and the nutrients that they displace, there are also important indications that protein per se may affect cardiometabolic health via the many amino acids that are present in typically contrasting levels in plant compared with animal proteins."
+  }
+ ],
+ "all_keys": [
+  {
+   "key": "Song2016Association",
+   "title": "Association of Animal and Plant Protein Intake With All-Cause and Cause-Specific Mortality.",
+   "journal": "JAMA internal medicine",
+   "year": 2016,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Song, Mingyang"
+  },
+  {
+   "key": "Huang2020Association",
+   "title": "Association Between Plant and Animal Protein Intake and Overall and Cause-Specific Mortality.",
+   "journal": "JAMA internal medicine",
+   "year": 2020,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Huang, Jiaqi"
+  },
+  {
+   "key": "Budhathoki2019Association",
+   "title": "Association of Animal and Plant Protein Intake With All-Cause and Cause-Specific Mortality in a Japanese Cohort.",
+   "journal": "JAMA internal medicine",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Budhathoki, Sanjeev"
+  },
+  {
+   "key": "Tharrey2018Patterns",
+   "title": "Patterns of plant and animal protein intake are strongly associated with cardiovascular mortality: the Adventist Health Study-2 cohort.",
+   "journal": "International journal of epidemiology",
+   "year": 2018,
+   "quartile": "Q2",
+   "theme": "mortality",
+   "first_author": "Tharrey, Marion"
+  },
+  {
+   "key": "Chen2020Dietary",
+   "title": "Dietary protein intake and all-cause and cause-specific mortality: results from the Rotterdam Study and a meta-analysis of prospective cohort studies.",
+   "journal": "European journal of epidemiology",
+   "year": 2020,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Chen, Zhangling"
+  },
+  {
+   "key": "Virtanen2019Dietary",
+   "title": "Dietary proteins and protein sources and risk of death: the Kuopio Ischaemic Heart Disease Risk Factor Study.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Virtanen, Heli E K"
+  },
+  {
+   "key": "Andrews2025Associations",
+   "title": "Associations between national plant-based vs animal-based protein supplies and age-specific mortality in human populations.",
+   "journal": "Nature communications",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Andrews, Caitlin J"
+  },
+  {
+   "key": "Fahimeh2023Differences",
+   "title": "Differences in all-cause mortality risk associated with animal and plant dietary protein sources consumption",
+   "journal": "Scientific Reports",
+   "year": 2023,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Fahimeh Haghighatdoost"
+  },
+  {
+   "key": "BarrantesEspinola2026Isocaloric",
+   "title": "Isocaloric substitution of animal protein with plant protein and its impact on all-cause, cardiovascular, and cancer mortality: A systematic review and meta-analysis.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2026,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Barrantes-Espinola, Gabriel"
+  },
+  {
+   "key": "Meroo2022Animal",
+   "title": "Animal Protein Intake Is Inversely Associated With Mortality in Older Adults: The InCHIANTI Study.",
+   "journal": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+   "year": 2022,
+   "quartile": "Q2",
+   "theme": "mortality",
+   "first_author": "Mero\u00f1o, Tom\u00e1s"
+  },
+  {
+   "key": "Qi2020Associations",
+   "title": "Associations of dietary protein intake with all-cause, cardiovascular disease, and cancer mortality: A systematic review and meta-analysis of cohort studies.",
+   "journal": "Nutrition, metabolism, and cardiovascular diseases : NMCD",
+   "year": 2020,
+   "quartile": "Q2",
+   "theme": "mortality",
+   "first_author": "Qi, Xiang-Xiu"
+  },
+  {
+   "key": "MartnezTabar2026High",
+   "title": "High plant protein intake decreases all-cause mortality in the \"Seguimiento Universidad de Navarra\" (SUN) cohort European journal of nutrition.",
+   "journal": "European journal of nutrition",
+   "year": 2026,
+   "quartile": "Q2",
+   "theme": "mortality",
+   "first_author": "Mart\u00ednez-Tabar, Ainara"
+  },
+  {
+   "key": "Katagiri2022Total",
+   "title": "Total, animal, and plant protein intake and pneumonia mortality in the Japan Public Health Center-based Prospective Study.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "mortality",
+   "first_author": "Katagiri, Ryoko"
+  },
+  {
+   "key": "Li2017Effect",
+   "title": "Effect of Plant Protein on Blood Lipids: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "journal": "Journal of the American Heart Association",
+   "year": 2017,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Li, Siying S"
+  },
+  {
+   "key": "Mariotti2019Animal",
+   "title": "Animal and Plant Protein Sources and Cardiometabolic Health.",
+   "journal": "Advances in nutrition (Bethesda, Md.)",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Mariotti, Fran\u00e7ois"
+  },
+  {
+   "key": "Christel2023Animal",
+   "title": "Animal versus plant-based protein and risk of cardiovascular disease and type 2 diabetes: a systematic review of randomized controlled trials and prospective cohort studies",
+   "journal": "Food & Nutrition Research",
+   "year": 2023,
+   "quartile": "Q2",
+   "theme": "cardiovascular",
+   "first_author": "Christel J. E. Lamberg-Allardt"
+  },
+  {
+   "key": "Glenn2024Dietary",
+   "title": "Dietary plant-to-animal protein ratio and risk of cardiovascular disease in 3 prospective cohorts.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Glenn, Andrea J"
+  },
+  {
+   "key": "Zheng2024Dietary",
+   "title": "Dietary intake of plant- and animal-derived protein and incident cardiovascular diseases: the pan-European EPIC-CVD case-cohort study.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Zheng, Ju-Sheng"
+  },
+  {
+   "key": "Virtanen2018Intake",
+   "title": "Intake of Different Dietary Proteins and Risk of Heart Failure in Men: The Kuopio Ischaemic Heart Disease Risk Factor Study.",
+   "journal": "Circulation. Heart failure",
+   "year": 2018,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Virtanen, Heli E K"
+  },
+  {
+   "key": "Egert2025Protein",
+   "title": "Protein intake and cardiovascular diseases: an umbrella review of systematic reviews for the evidence-based guideline on protein intake of the German Nutrition Society.",
+   "journal": "European journal of nutrition",
+   "year": 2025,
+   "quartile": "Q2",
+   "theme": "cardiovascular",
+   "first_author": "Egert, Sarah"
+  },
+  {
+   "key": "Boeing2024Dietary",
+   "title": "Dietary protein and blood pressure: an umbrella review of systematic reviews and evaluation of the evidence.",
+   "journal": "European journal of nutrition",
+   "year": 2024,
+   "quartile": "Q2",
+   "theme": "cardiovascular",
+   "first_author": "Boeing, Heiner"
+  },
+  {
+   "key": "Mousavi2022Dietary",
+   "title": "Dietary intake of total, animal and plant proteins and the risk of coronary heart disease and hypertension: a systematic review and dose-response meta-analysis of prospective cohort studies.",
+   "journal": "Critical reviews in food science and nutrition",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Mousavi, Seyed Mohammad"
+  },
+  {
+   "key": "Tark2025Dietary",
+   "title": "Dietary Intake of Protein by Food Source and Incident Hypertension Among Diverse US Adults: The MESA Study.",
+   "journal": "Journal of the American Heart Association",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Tark, Ji Yun"
+  },
+  {
+   "key": "Yao2025Impact",
+   "title": "Impact of Quantity and Type of Dietary Protein on Cardiovascular Disease Risk Factors Using Standard and Network Meta-analyses of Randomized Controlled Trials.",
+   "journal": "Nutrition reviews",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Yao, Yueying"
+  },
+  {
+   "key": "Erlich2024A",
+   "title": "A systematic review and meta-analysis of randomized trials of substituting soymilk for cow's milk and intermediate cardiometabolic outcomes: understanding the impact of dairy alternatives in the transition to plant-based diets on cardiometabolic health.",
+   "journal": "BMC medicine",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Erlich, M N"
+  },
+  {
+   "key": "Yang2021Circulating",
+   "title": "Circulating trimethylamine N-oxide in association with diet and cardiometabolic biomarkers: an international pooled analysis.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2021,
+   "quartile": "Q1",
+   "theme": "cardiovascular",
+   "first_author": "Yang, Jae Jeong"
+  },
+  {
+   "key": "Tian2017Dietary",
+   "title": "Dietary Protein Consumption and the Risk of Type 2 Diabetes: A Systematic Review and Meta-Analysis of Cohort Studies.",
+   "journal": "Nutrients",
+   "year": 2017,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Tian, Shuang"
+  },
+  {
+   "key": "Fan2019Dietary",
+   "title": "Dietary Protein Consumption and the Risk of Type 2 Diabetes: ADose-Response Meta-Analysis of Prospective Studies.",
+   "journal": "Nutrients",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Fan, Mengying"
+  },
+  {
+   "key": "Fotouhi2024Association",
+   "title": "Association between total, animal, and plant protein intake and type 2 diabetes risk in adults: A systematic review and dose-response meta-analysis of prospective cohort studies.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Fotouhi Ardakani, Amirmahdi"
+  },
+  {
+   "key": "Schulze2024Protein",
+   "title": "Protein intake and type 2 diabetes mellitus: an umbrella review of systematic reviews for the evidence-based guideline for protein intake of the German Nutrition Society.",
+   "journal": "European journal of nutrition",
+   "year": 2024,
+   "quartile": "Q2",
+   "theme": "diabetes_metabolic",
+   "first_author": "Schulze, Matthias B"
+  },
+  {
+   "key": "ChalvonDemersay2017A",
+   "title": "A Systematic Review of the Effects of Plant Compared with Animal Protein Sources on Features of Metabolic Syndrome.",
+   "journal": "The Journal of nutrition",
+   "year": 2017,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Chalvon-Demersay, Tristan"
+  },
+  {
+   "key": "Markova2017Isocaloric",
+   "title": "Isocaloric Diets High in Animal or Plant Protein Reduce Liver Fat and Inflammation in Individuals With Type 2 Diabetes.",
+   "journal": "Gastroenterology",
+   "year": 2017,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Markova, Mariya"
+  },
+  {
+   "key": "Sluik2019Protein",
+   "title": "Protein intake and the incidence of pre-diabetes and diabetes in 4 population-based studies: the PREVIEW project.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Sluik, Diewertje"
+  },
+  {
+   "key": "Chen2020Associations",
+   "title": "Associations of specific dietary protein with longitudinal insulin resistance, prediabetes and type 2 diabetes: The Rotterdam Study.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2020,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Chen, Zhangling"
+  },
+  {
+   "key": "Tabaeifard2024Association",
+   "title": "Association between protein intake and risk of gestational diabetes mellitus: A systematic review and dose-response meta-analysis of cohort studies.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Tabaeifard, Razieh"
+  },
+  {
+   "key": "Kahleova2018A",
+   "title": "A plant-based diet in overweight individuals in a 16-week randomized clinical trial: metabolic benefits of plant protein.",
+   "journal": "Nutrition & diabetes",
+   "year": 2018,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Kahleova, Hana"
+  },
+  {
+   "key": "Lee2022Association",
+   "title": "Association of animal and plant protein intakes with biomarkers of insulin and insulin-like growth factor axis.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "diabetes_metabolic",
+   "first_author": "Lee, Dong Hoon"
+  },
+  {
+   "key": "CarballoCasla2024Protein",
+   "title": "Protein Intake and Mortality in Older Adults With Chronic Kidney Disease.",
+   "journal": "JAMA network open",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "kidney",
+   "first_author": "Carballo-Casla, Adri\u00e1n"
+  },
+  {
+   "key": "Yu2024Association",
+   "title": "Association between dietary protein intake and risk of chronic kidney disease: a systematic review and meta-analysis",
+   "journal": "Frontiers in Nutrition",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "kidney",
+   "first_author": "Yu Cheng"
+  },
+  {
+   "key": "Sepide2025Dietary",
+   "title": "Dietary intake of total, animal, and plant proteins and risk of chronic kidney disease: systematic review and dose-response meta-analysis of prospective cohort studies",
+   "journal": "BMC Nutrition",
+   "year": 2025,
+   "quartile": "Q2",
+   "theme": "kidney",
+   "first_author": "Sepide Talebi"
+  },
+  {
+   "key": "Chen2016The",
+   "title": "The Associations of Plant Protein Intake With All-Cause Mortality in CKD.",
+   "journal": "American journal of kidney diseases : the official journal of the National Kidney Foundation",
+   "year": 2016,
+   "quartile": "Q1",
+   "theme": "kidney",
+   "first_author": "Chen, Xiaorui"
+  },
+  {
+   "key": "Milou2019High",
+   "title": "High Dietary Intake of Vegetable Protein Is Associated With Lower Prevalence of Renal Function Impairment: Results of the Dutch DIALECT-1 Cohort",
+   "journal": "Kidney International Reports",
+   "year": 2019,
+   "quartile": "Q1",
+   "theme": "kidney",
+   "first_author": "Milou M. Oosterwijk"
+  },
+  {
+   "key": "Picard2021The",
+   "title": "The Impact of Protein Type on Phosphorus Intake, Serum Phosphate Concentrations, and Nutrition Status in Adults with Chronic Kidney Disease: A Critical Review.",
+   "journal": "Advances in nutrition (Bethesda, Md.)",
+   "year": 2021,
+   "quartile": "Q1",
+   "theme": "kidney",
+   "first_author": "Picard, Kelly"
+  },
+  {
+   "key": "Lim2021Animal",
+   "title": "Animal Protein versus Plant Protein in Supporting Lean Mass and Muscle Strength: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "journal": "Nutrients",
+   "year": 2021,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Lim, Meng Thiam"
+  },
+  {
+   "key": "ReidMcCann2025Effect",
+   "title": "Effect of Plant Versus Animal Protein on Muscle Mass, Strength, Physical Performance, and Sarcopenia: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+   "journal": "Nutrition reviews",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Reid-McCann, Rachel J"
+  },
+  {
+   "key": "Struijk2022Protein",
+   "title": "Protein intake and risk of frailty among older women in the Nurses' Health Study.",
+   "journal": "Journal of cachexia, sarcopenia and muscle",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Struijk, Ellen A"
+  },
+  {
+   "key": "VzquezFernndez2025Plant",
+   "title": "Plant and Animal Protein Intake and Transitions From Multimorbidity to Frailty and Mortality in Older Adults.",
+   "journal": "Journal of cachexia, sarcopenia and muscle",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "V\u00e1zquez-Fern\u00e1ndez, Aitana"
+  },
+  {
+   "key": "Zheng2022The",
+   "title": "The Isocaloric Substitution of Plant-Based and Animal-Based Protein in Relation to Aging-Related Health Outcomes: A Systematic Review.",
+   "journal": "Nutrients",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Zheng, Jiali"
+  },
+  {
+   "key": "ShamsWhite2018Animal",
+   "title": "Animal versus plant protein and adult bone health: A systematic review and meta-analysis from the National Osteoporosis Foundation.",
+   "journal": "PloS one",
+   "year": 2018,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Shams-White, Marissa M"
+  },
+  {
+   "key": "Itkonen2021Partial",
+   "title": "Partial Replacement of Animal Proteins with Plant Proteins for 12 Weeks Accelerates Bone Turnover Among Healthy Adults: A Randomized Clinical Trial.",
+   "journal": "The Journal of nutrition",
+   "year": 2021,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Itkonen, Suvi T"
+  },
+  {
+   "key": "Domi2025A",
+   "title": "A Well-Balanced Vegan Diet Does not Compromise Daily Mixed Muscle Protein Synthesis Rates when Compared with an Omnivorous Diet in Active Older Adults: A Randomized Controlled Cross-Over Trial.",
+   "journal": "The Journal of nutrition",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Domi\u0107, Jacintha"
+  },
+  {
+   "key": "van2026Effects",
+   "title": "Effects of a self-selected vegetarian compared with an omnivorous diet on protein intake and muscle mass in older adults during resistance exercise: the IMPACT randomized controlled trial.",
+   "journal": "The American journal of clinical nutrition",
+   "year": 2026,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "van Oppenraaij, Sophie L"
+  },
+  {
+   "key": "Wu2025Dietary",
+   "title": "Dietary protein intake and body composition, sarcopenia and sarcopenic obesity: A prospective population-based study.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "muscle_bone_aging",
+   "first_author": "Wu, Yahong"
+  },
+  {
+   "key": "Sabina2022Dietary",
+   "title": "Dietary Intakes of Animal and Plant Proteins and Risk of Colorectal Cancer: The EPIC-Italy Cohort",
+   "journal": "Cancers",
+   "year": 2022,
+   "quartile": "Q2",
+   "theme": "cancer",
+   "first_author": "Sabina Sieri"
+  },
+  {
+   "key": "Beigrezaei2024The",
+   "title": "The association between animal protein, plant protein, and their substitution with bladder cancer risk: a pooled analysis of 10 cohort studies.",
+   "journal": "European journal of nutrition",
+   "year": 2024,
+   "quartile": "Q2",
+   "theme": "cancer",
+   "first_author": "Beigrezaei, Sara"
+  },
+  {
+   "key": "Shiraseb2025Dietary",
+   "title": "Dietary Intake of Animal and Plant Proteins and Risk of Gastrointestinal Cancer Mortality: Results from the Golestan Cohort Study.",
+   "journal": "The Journal of nutrition",
+   "year": 2025,
+   "quartile": "Q1",
+   "theme": "cancer",
+   "first_author": "Shiraseb, Farideh"
+  },
+  {
+   "key": "Lpine2021A",
+   "title": "A Scoping Review: Metabolomics Signatures Associated with Animal and Plant Protein Intake and Their Potential Relation with Cardiometabolic Risk.",
+   "journal": "Advances in nutrition (Bethesda, Md.)",
+   "year": 2021,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "L\u00e9pine, Ga\u00efa"
+  },
+  {
+   "key": "Elie2022Plant",
+   "title": "Plant and Animal Protein Intakes Largely Explain the Nutritional Quality and Health Value of Diets Higher in Plants: A Path Analysis in French Adults",
+   "journal": "Frontiers in Nutrition",
+   "year": 2022,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "Elie Perraud"
+  },
+  {
+   "key": "Francesco2024Redefining",
+   "title": "Redefining Protein Quality: Integrating Health Outcomes and Environmental Impacts in the Plant-Animal Protein Debate",
+   "journal": "Foods",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "Francesco Visioli"
+  },
+  {
+   "key": "Lpine2024Increasing",
+   "title": "Increasing plant protein in the diet induces changes in the plasma metabolome that may be beneficial for metabolic health. A randomized crossover study in males.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": 2024,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "L\u00e9pine, Ga\u00efa"
+  },
+  {
+   "key": "Pivrinta2020Replacing",
+   "title": "Replacing Animal-Based Proteins with Plant-Based Proteins Changes the Composition of a Whole Nordic Diet-A Randomised Clinical Trial in Healthy Finnish Adults.",
+   "journal": "Nutrients",
+   "year": 2020,
+   "quartile": "Q1",
+   "theme": "mechanisms_diet_quality",
+   "first_author": "P\u00e4iv\u00e4rinta, Essi"
+  }
+ ]
+}
