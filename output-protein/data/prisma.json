@@ -1,0 +1,30 @@
+{
+  "searches": {
+    "pubmed_core": 360,
+    "pubmed_substitution": 110,
+    "openalex": 300
+  },
+  "identified": 770,
+  "deduplicated": 619,
+  "duplicates_removed": 151,
+  "screen_excluded": {
+    "no_plant_vs_animal_comparison": 234,
+    "non_human": 40,
+    "no_abstract": 31,
+    "no_health_outcome": 28,
+    "no_doi": 9
+  },
+  "screened_in": 277,
+  "quality_excluded": 67,
+  "doi_excluded": 0,
+  "eligible": 210,
+  "pubmed_queries": {
+    "core": "(\"plant protein\"[tiab] OR \"plant-based protein\"[tiab] OR \"vegetable protein\"[tiab] OR \"Plant Proteins, Dietary\"[mh]) AND (\"animal protein\"[tiab] OR \"Animal Proteins, Dietary\"[mh]) AND (mortality[tiab] OR cardiovascular[tiab] OR diabetes[tiab] OR cancer[tiab] OR kidney[tiab] OR \"blood pressure\"[tiab] OR cholesterol[tiab] OR bone[tiab] OR muscle[tiab] OR sarcopenia[tiab] OR frailty[tiab] OR \"body weight\"[tiab]) AND humans[mh] AND english[la]",
+    "substitution": "(\"plant protein\"[tiab] OR \"plant-based protein\"[tiab] OR \"vegetable protein\"[tiab] OR \"Plant Proteins, Dietary\"[mh]) AND (substitut*[tiab] OR replac*[tiab]) AND (mortality[tiab] OR cardiovascular[tiab] OR diabetes[tiab] OR cancer[tiab] OR kidney[tiab] OR \"blood pressure\"[tiab] OR cholesterol[tiab] OR bone[tiab] OR muscle[tiab] OR sarcopenia[tiab] OR frailty[tiab] OR \"body weight\"[tiab]) AND humans[mh] AND english[la]"
+  },
+  "openalex_query": "plant protein animal protein intake mortality cardiovascular diabetes",
+  "date_range": [
+    2016,
+    2026
+  ]
+}
